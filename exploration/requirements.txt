@@ -6,4 +6,4 @@ numpy
 matplotlib
 pymkv==2.0.0 # https://github.com/GitBib/pymkv
 pyAudioAnalysis==0.3.14
-lxml==4.9.3
+lxml==6.1.0
